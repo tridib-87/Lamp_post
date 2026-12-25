@@ -8,6 +8,8 @@ int main() {
     
     sum = num1 + num2;
     printf("Sum: %d\n", sum);
+
+chol chol chol."Push"
     
     return 0;
 }
